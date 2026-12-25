@@ -25,3 +25,17 @@ Read [devices and icons](references/devices-icons.md) for dimensions, physical t
 ## Review
 
 For an audit, connect each concrete issue to a source page, its effect on use and a correction. For a build, inspect at native resolution and compare against the relevant example. Check focus, key-only traversal, touch reach, long strings, destructive confirmations and restoration on return. State which behaviors were exercised, simulated or left unverified. For icon work compare aligned silhouettes at actual size on light and dark backgrounds.
+
+## Optical review
+
+Apply these five checks to peer icons, controls and repeated UI elements. This is an additional review standard introduced in this skill. Historical platform specifications still apply.
+
+1. **Visually aligned** — compare visible edges, baselines, spacing and internal details across each row and column.
+2. **Visually proportional** — preserve natural shapes and balance visual weight, stroke thickness, detail and negative space against the group.
+3. **Visually centered** — center each symbol within its container, then center the complete object in its slot. Account for asymmetric details and directional shapes.
+4. **Visually the same height** — compare apparent tops and bottoms. Adjust rounded or pointed extremes when they look shorter than flat edges.
+5. **Visually the same width** — compare apparent side edges and breathing room independently of height. Redraw narrow or wide forms as needed without stretching them.
+
+Render the set side by side at actual target size, including its smallest export. Compare visible artwork before effects, then inspect the finished result in context. Use guides to catch offsets and remove them for a final visual check. Equal canvases and passing bounds checks alone cannot establish optical balance. Preserve hit areas and intentional hierarchy. Correct outliers and recheck their neighbors. Report any unverified size or deliberate exception.
+
+Compare the solid object first, then check the final glow, shadow and highlights on light and dark backgrounds. Keep focus changes from shifting the object.
