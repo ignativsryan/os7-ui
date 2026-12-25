@@ -1,0 +1,4 @@
+interface:
+  display_name: "BlackBerry OS 7 UI"
+  short_description: "Design and review classic BlackBerry 7.1 screens and icons"
+  default_prompt: "Use $os7-ui to review my BlackBerry OS 7 screen and icons against the 7.1 smartphone guidelines."
